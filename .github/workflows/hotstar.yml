@@ -15,7 +15,7 @@ on:
 
 jobs:
   build:
-    runs-on: [Self-Hosted-Runner, linux]
+    runs-on: [self-hosted, linux]
 
     steps:
       # 1. Checkout code
